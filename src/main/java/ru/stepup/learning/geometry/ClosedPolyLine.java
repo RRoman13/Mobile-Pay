@@ -1,0 +1,56 @@
+package ru.stepup.learning.geometry;
+
+import ru.stepup.learning.geometry.Measurable;
+
+import java.util.Arrays;
+
+public class ClosedPolyLine extends PolyLine implements Measurable {
+
+    public ClosedPolyLine(Dot[] polyLine) {
+        super(polyLine);
+        ensureClosed();
+    }
+
+    private Dot getFirstDot() {
+        return this.polyLine[0];
+    }
+
+    private Dot getLastDot() {
+        return this.polyLine[this.polyLine.length - 1];
+    }
+
+
+    // Метод, который проверяет, что если точек меньше 2, то замкнуть невозможно,
+    // а также, что координаты ломанной заранее не являются замкнутыми
+    // и этот метод замыкает линию
+    private void ensureClosed() {
+        //проверяет, что точек меньше 2
+        if (this.polyLine.length <= 2) {
+            throw new IllegalArgumentException("Points must be 2 and more");
+        }
+        //проверяет, что координаты первой и последней точек разные и
+        // в таком случае добавляет в конец массива координаты первой точки
+        if (!areDotsEqual(getFirstDot(), getLastDot())) {
+            // Новый массив собирается из скопированного исходного, но на 1 элемент длинее
+            Dot[] ClosedPolyLine = Arrays.copyOf(this.polyLine, this.polyLine.length + 1);
+            // Присваиваем последнему элементу нового массива координаты первой точки исх. массива
+            ClosedPolyLine[this.polyLine.length] = new Dot(getFirstDot().getX(), getFirstDot().getY());
+            // Перезаписываем исх. массив новым
+            this.polyLine = ClosedPolyLine;
+        }
+    }
+
+    private boolean areDotsEqual(Dot firstDot, Dot lastDot) {
+        return getFirstDot().getX() == getLastDot().getX() && getFirstDot().getY() == getLastDot().getY();
+    }
+
+    public double getLength() {
+        return super.getLength();
+    }
+
+    @Override
+    public String toString() {
+        return "Линия замкнутая" + Arrays.toString(polyLine);
+    }
+
+}
