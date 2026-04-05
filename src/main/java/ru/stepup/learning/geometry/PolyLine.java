@@ -1,11 +1,11 @@
 package ru.stepup.learning.geometry;
 
-import ru.stepup.learning.Measurable;
+import ru.stepup.learning.geometry.Measurable;
 
 import java.util.Arrays;
 
-class PolyLine implements Measurable {
-    protected Dot[] polyLine;
+public class PolyLine implements Measurable {
+    public Dot[] polyLine;
 
     public PolyLine() { //При создании объекта можно ничего не указывать
         this.polyLine = new Dot[0];

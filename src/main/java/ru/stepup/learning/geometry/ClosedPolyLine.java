@@ -1,10 +1,10 @@
 package ru.stepup.learning.geometry;
 
-import ru.stepup.learning.Measurable;
+import ru.stepup.learning.geometry.Measurable;
 
 import java.util.Arrays;
 
-class ClosedPolyLine extends PolyLine implements Measurable {
+public class ClosedPolyLine extends PolyLine implements Measurable {
 
     public ClosedPolyLine(Dot[] polyLine) {
         super(polyLine);

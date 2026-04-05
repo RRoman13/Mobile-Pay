@@ -1,6 +1,6 @@
 package ru.stepup.learning.geometry;
 
-class Point3D extends Point {
+public class Point3D extends Point {
     private int z;
 
     public Point3D(int x, int y, int z) {

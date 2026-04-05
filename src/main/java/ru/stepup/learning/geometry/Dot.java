@@ -1,6 +1,6 @@
 package ru.stepup.learning.geometry;
 
-class Dot {
+public class Dot {
     //Координата Х и Y: числа
     private int x, y;
 

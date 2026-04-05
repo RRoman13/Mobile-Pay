@@ -1,9 +1,10 @@
 package ru.stepup.learning.geometry;
 
-import ru.stepup.learning.Measurable;
+import ru.stepup.learning.geometry.Measurable;
 
-class Line implements Measurable {
-    Dot begin, end;
+public class Line implements Measurable {
+    public Dot begin;
+    public Dot end;
 
     //Конструктор для объектов с указанием четырех целых чисел (x y начала и x y конца)
     public Line(int x1, int y1, int x2, int y2) {

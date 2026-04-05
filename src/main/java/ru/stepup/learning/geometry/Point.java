@@ -1,6 +1,6 @@
 package ru.stepup.learning.geometry;
 
-class Point {
+public class Point {
     private int x, y;
 
     public Point(int x, int y) {
