@@ -1,4 +1,4 @@
-package ru.stepup.payments;
+package ru.stepup.learning.practics_based_java;
 
 
 import java.lang.reflect.Array;
@@ -6,34 +6,6 @@ import java.util.Arrays;
 import java.util.Random;
 
 public class Massiv {
-    public static void main(String[] args) {
-        int[] arr = {1, 2, 3, 4, 5, 6, 7};
-        int[] ins = {11, 22, 33, 44};
-        int[] arr1 = {10, 20, 30, 40, 50};
-        int[] arr2 = {60, 70, 80, 90, 100};
-        int x = 111;
-        int pos = 3;
-
-        System.out.println("Задание 2 - индекс последнего вхождения x в массив arr = " + findLast(arr, x));
-        System.out.println("Задание 3 - Максимальное значение = " + maxAbs(arr));
-        System.out.println("Задание 4 - Кол-во положит. элементов массива = " + countPositive(arr));
-        System.out.println("Задание 5 - Массив палиндром? - " + palindrom(arr));
-        System.out.println();
-
-        System.out.println("Задание 6 - исх. массив до метода: " + Arrays.toString(arr));
-        System.out.print("Задание 6 - Вызов метода реверса: ");
-        reverse(arr)        ;
-        System.out.println("Задание 6 - исх. массив после метода: " + Arrays.toString(arr));
-        System.out.println();
-
-        System.out.print("Задание 7 - Возвратный реверс: " + Arrays.toString(reverseBack(arr)));
-        System.out.println();
-        System.out.println("Задание 8 - Объединение: " + Arrays.toString(concat(arr1, arr2)));
-        System.out.println("Задание 9 - Все вхождения: " + Arrays.toString(findAll(arr, x)));
-        System.out.println("Задание 10 - Удалить негатив: " + Arrays.toString(deleteNegative(arr)));
-        System.out.println("Задание 11 - Добавление в массив: " + Arrays.toString(add(arr, x, pos)));
-        System.out.println("Задание 12 - Добавление массива в массив: " + Arrays.toString(add(arr, ins, pos)));
-    }
 
     // Задание 1 - Поиск первого значения:
     // Необходимо реализовать метод таким образом, чтобы он возвращал индекс первого вхождения числа x в

@@ -1,4 +1,6 @@
-package ru.stepup.payments;
+package ru.stepup.learning.geometry;
+
+import ru.stepup.learning.geometry.Measurable;
 
 //Создайте класс Линия (Line), расположенную на двумерной плоскости, которая описывается:
 //Координата начала: Точка
@@ -20,6 +22,9 @@ package ru.stepup.payments;
 //Линия 2 начиналась в Точке {10;11} и кончалась в Точке {15;19}
 //Линия 3 начиналась в Точке конца Линии 1, а кончалась в Точке начала Линии 2
 
+import ru.stepup.learning.geometry.Dot;
+import ru.stepup.learning.geometry.Line;
+
 //Используя эти объекты, выполните следующее:
 //
 //Выведите текстовое представление Линии 3 на экран
@@ -28,46 +33,18 @@ package ru.stepup.payments;
 //Рассчитайте суммарную длину всех трех линий и выведите её на экран
 //Подсказка: текстовое представление объекта лучше реализовывать в переопределенном методе toString().        ·
 //наименование метода расчета длины линии - getLength
-public class ObjClassTask2 {
-    public static void main(String[] args) {
 
-        //Линия 1 начиналась в Точке {1;3} и кончалась в Точке {5;8}.
-        Dot dot1 = new Dot(1,3);
-        Dot dot3 = new Dot(5,8);
-        Line line1 = new Line(dot1,dot3);
-        //Линия 2 начиналась в Точке {10;11} и кончалась в Точке {15;19}
-        Line line2 = new Line(10,11,15,19);
-        //Линия 3 начиналась в Точке конца Линии 1, а кончалась в Точке начала Линии 2
-        Line line3 = new Line(line1.end,line2.begin);
-
-        //Выведите текстовое представление Линии 3 на экран
-        System.out.println("line3 до изменений: " + line3);
-        //Измените координаты точек начала и конца Линии 3 таким образом, чтобы изменились все три объекта Линии
-        dot3.setX(6);
-        dot3.setY(9);
-        line2.begin.setX(11);
-        line2.begin.setY(12);
-        //Выведите текстовое представление Линии 3 на экран после изменения её состояния
-        System.out.println("Вывод линий ПОСЛЕ изменений");
-        System.out.println("line3 после изменений: " + line3);
-
-        //Рассчитайте суммарную длину всех трех линий и выведите её на экран
-        System.out.print("Длина всех линий = ");
-        System.out.println(line1.getLength() + line2.getLength() + line3.getLength());
-
-    }
-}
-
-class Line implements Measurable {
-    Dot begin, end;
+public class Line implements Measurable {
+    public Dot begin;
+    public Dot end;
 
     //Конструктор для объектов с указанием четырех целых чисел (x y начала и x y конца)
-    public Line(int x1, int y1, int x2, int y2){
-        this(new Dot(x1,y1), new Dot(x2,y2)); // Конструктор, в котором создаются объекты класса "Точка"
+    public Line(int x1, int y1, int x2, int y2) {
+        this(new Dot(x1, y1), new Dot(x2, y2)); // Конструктор, в котором создаются объекты класса "Точка"
     }
 
     //Конструктор для объектов с указанием двух Точек
-    public Line(Dot begin, Dot end){
+    public Line(Dot begin, Dot end) {
         this.begin = begin;
         this.end = end;
     }
@@ -75,10 +52,10 @@ class Line implements Measurable {
     //Может вернуть длину Линии.
     // Для расчёта длины следует использовать формулу расчёта гипотенузы:
     // корень суммы квадратов катетов. - Для извлечения корня можно использовать Math.sqrt.
-    public double getLength(){ // метод ничего не принимает
+    public double getLength() { // метод ничего не принимает
         int dx = this.end.getX() - this.begin.getX(); // а обращение к переменным идет при помощи this
         int dy = this.end.getY() - this.begin.getY();
-        return Math.sqrt(dx*dx + dy*dy);
+        return Math.sqrt(dx * dx + dy * dy);
     }
 
     @Override

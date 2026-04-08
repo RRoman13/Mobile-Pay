@@ -1,4 +1,9 @@
-package ru.stepup.payments;
+package ru.stepup.learning.geometry;
+
+import ru.stepup.learning.geometry.Measurable;
+
+import java.util.Arrays;
+
 //Создайте класс Ломаная (PolyLine), которая будет представлять собой ломаную линию (см. пример на рис.1),
 // которая описывается: массив Точек, через которые линия проходит
 //При создании объекта можно ничего не указывать, или указать начальный набор Точек
@@ -19,36 +24,8 @@ package ru.stepup.payments;
 // Если изменения отразились в данной точке, в Ломаной и в двух Линиях массива (из пункта 3), то задача решена верно
 //Подсказка: текстовое представление объекта лучше реализовывать в переопределенном методе toString()
 
-import java.util.Arrays;
-
-public class ObjClassTask3 {
-    public static void main(String[] args) {
-        //Создать Ломаную, проходящую через точки {1;5}, {2;8}, {5;3}, {8,9}
-        Dot dot1 = new Dot(1, 5);
-        Dot dot2 = new Dot(2, 8);
-        Dot dot3 = new Dot(5, 3);
-        Dot dot4 = new Dot(8, 9);
-        Dot[] line = {dot1, dot2, dot3, dot4};
-        PolyLine polyLine = new PolyLine(line);
-
-        System.out.println("Ломанная - массив точек: " + polyLine);
-        System.out.println("Ломанная - Длина массива точек: " + polyLine.polyLine.length);
-        System.out.println("Ломанная - массив линий: " + Arrays.toString(polyLine.getLines()));
-        System.out.println("Ломанная - Длина массива линий: " + polyLine.getLines().length);
-        System.out.println("Длина всех линий в ломаной = " + polyLine.getLength());
-        System.out.println();
-        System.out.println("Изменились координаты Точки {2,8} таким образом, чтобы она стала иметь значение {12,8}.");
-        dot2.setX(12);
-        System.out.println("Точка {2,8} после изменения стала = " + dot2);
-        System.out.println("Ломанная - массив точек после изменения: " + polyLine);
-        System.out.println("Ломанная - массив линий после изменения: " + Arrays.toString(polyLine.getLines()));
-
-    }
-
-}
-
-class PolyLine implements Measurable {
-    protected Dot[] polyLine;
+public class PolyLine implements Measurable {
+    public Dot[] polyLine;
 
     public PolyLine() { //При создании объекта можно ничего не указывать
         this.polyLine = new Dot[0];
@@ -84,8 +61,8 @@ class PolyLine implements Measurable {
     public double getLength() {
         double lenPolyLine = 0;
 
-        for (int i = 0; i < this.polyLine.length-1; i++) { // По аналогии с методом getLines нужно ориентироваться
-                                                            // на кол-во линий в ломаной, а не на кол-во точек
+        for (int i = 0; i < this.polyLine.length - 1; i++) { // По аналогии с методом getLines нужно ориентироваться
+            // на кол-во линий в ломаной, а не на кол-во точек
             int dx = this.polyLine[i].getX() - this.polyLine[i + 1].getX();
             int dy = this.polyLine[i].getY() - this.polyLine[i + 1].getY();
             double lenLine = Math.sqrt(dx * dx + dy * dy);

@@ -1,4 +1,4 @@
-package ru.stepup.payments;
+package ru.stepup.learning.lections;
 
 public class OopColor {
     // В классе задаем поля

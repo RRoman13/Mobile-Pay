@@ -1,4 +1,4 @@
-package ru.stepup.payments;
+package ru.stepup.learning.lections;
 
 class A {
     A(int i) {

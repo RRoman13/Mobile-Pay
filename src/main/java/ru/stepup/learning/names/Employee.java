@@ -1,4 +1,4 @@
-package ru.stepup.payments;
+package ru.stepup.learning.names;
 
 public class Employee {
     private String nameEmployee;

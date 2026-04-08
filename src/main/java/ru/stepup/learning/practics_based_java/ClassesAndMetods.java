@@ -1,29 +1,9 @@
-package ru.stepup.payments;
+package ru.stepup.learning.practics_based_java;
 
 public class ClassesAndMetods {
     public static char symbol = '3'; // Переменная для 3 и 6 задания
     public static int numb = 32; // Переменная для 5 задания
 
-
-    public static void main(String[] args) {
-        int res = 5;
-        res = lastNumSum(res,11); // Перезапись переменной для 10 задания
-        res = lastNumSum(res,123); // Перезапись переменной для 10 задания
-        res = lastNumSum(res,14); // Перезапись переменной для 10 задания
-        res = lastNumSum(res,1); // Перезапись переменной для 10 задания
-
-        System.out.println("Задание 1: Дробная часть от числа = " + fraction(5.3));
-        System.out.println("Задание 2: Сумма двух последних цифр числа = " + sumLastNums(4568));
-        System.out.println("Задание 3: Символ " + symbol + " в число = " + charToNum(symbol));
-        System.out.println("Задание 4: Число положительное - " + isPositive(-3));
-        System.out.println("Задание 5: Число " + numb + " Двузначное? - " + is2Digits(numb));
-        System.out.println("Задание 6: Буква " + symbol + " Большая? - " + isUpperCase(symbol));
-        System.out.println("Задание 7: num в диапазоне между а и b? - " + isInRange(5,1,1));
-        System.out.println("Задание 8: а или b делятся нацело? - " + isDivisor(3,6));
-        System.out.println("Задание 9: Все 3 числа равны? - " + isEqual(3,3,3));
-        System.out.println("Задание 10: Многократный вызов lastNumSum = " + res);
-
-    }
 
     //Задание 1 - Дробная часть числа:
     // Необходимо реализовать метод таким образом, чтобы он возвращал только дробную часть числа х.
