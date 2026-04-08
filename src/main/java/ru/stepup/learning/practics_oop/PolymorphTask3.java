@@ -22,28 +22,6 @@ public class PolymorphTask3 {
         }
         System.out.println("Метод подсчета длины с объектами с типом интерфейса классов. Длина = " + len);
     }
-
-    public static void main(String[] args) {
-        Dot dot1 = new Dot(2,5);
-        Dot dot2 = new Dot(3,6);
-        Dot dot3 = new Dot(4,7);
-        Dot [] lines = {dot1,dot2,dot3};
-        Line line = new Line(dot1,dot2);
-        PolyLine polyLine = new PolyLine(lines);
-        ClosedPolyLine closedPolyLine = new ClosedPolyLine(lines);
-        Measurable[] objects = {line,polyLine,closedPolyLine};
-
-
-        System.out.print("line - ");
-        printLength(line);
-        System.out.print("polyLine - ");
-        printLength(polyLine);
-        System.out.print("closedPolyLine - ");
-        printLength(closedPolyLine);
-        System.out.print("massive objects - ");
-        printLength(objects);
-
-    }
 }
 
 

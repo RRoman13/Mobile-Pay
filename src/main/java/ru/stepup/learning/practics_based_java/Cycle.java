@@ -1,21 +1,6 @@
 package ru.stepup.learning.practics_based_java;
 
 public class Cycle {
-    public static void main(String[] args) {
-        int x = 4;
-        int y = 2;
-
-//        System.out.println("Задание 1 - Числа подряд: " + listNums(x));
-//        System.out.println("Задание 2 - Числа наоборот: " + reverseListNums(x));
-//        System.out.println("Задание 3 - Четные числа: " + chet(x));
-//        System.out.println("Задание 4 - Степень числа: " + x + " в степени " + y + " = " + pow(x, y));
-//        System.out.println("Задание 5 - Длина числа: " + numLen(x));
-//        System.out.println("Задание 6 - Знаки одинаковы в числе переменной x? - " + equalNum(x));
-//        square(x);
-//        leftTriangle(x);
-//        rightTriangle(x);
-        guessGame2(); //Вызов доработанного в 10 задании метода
-    }
 
     // Задание 1 - Числа подряд:
     // Необходимо реализовать метод таким образом, чтобы он возвращал строку,

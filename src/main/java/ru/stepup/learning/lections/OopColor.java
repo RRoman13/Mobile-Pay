@@ -1,4 +1,4 @@
-package ru.stepup.learning.practics_oop;
+package ru.stepup.learning.lections;
 
 public class OopColor {
     // В классе задаем поля

@@ -2,28 +2,6 @@ package ru.stepup.learning.practics_based_java;
 
 public class Сonditions {
 
-    public static void main(String[] args) {
-        int x = 1154;
-        int y = 60;
-        int z = 2;
-
-        System.out.println("Задание 1 - Модуль числа = " + abs(x));
-        System.out.println("Задание 2 - Безопасное деление = " + safeDiv(x, y));
-        System.out.println("Задание 3 - Максимум = " + max(x, y));
-        System.out.println("Задание 4 - Строка сравнения: " + makeDecision(x, y));
-        System.out.println("Задание 5 - Максимум = " + max3(x, y, z));
-        System.out.println("Задание 6 - два любых числа можно сложить так, чтобы получить третье? - " + sum3(x, y, z));
-        System.out.println("Задание 7 - Двойная сумма = " + sum2(x, y));
-        System.out.println("Задание 8 - Тридцать пять = " + is35(x));
-        System.out.println("Задание 9 - Волшебная шестерка = " + magic6(x, y));
-        System.out.println("Задание 10 - Возраст = " + age(x));
-        System.out.println("Задание 11 - День недели = " + day(x));
-
-        System.out.println("Задание 12 - Вывод дней недели:");
-        printDays("Суббота");
-
-    }
-
     //Задание 1 - Модуль числа.
     // Необходимо реализовать метод таким образом, чтобы он возвращал модуль числа х (если он был положительным,
     //то таким и остается, если он был отрицательным – то необходимо вернуть его без знака минус).
